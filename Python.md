@@ -1,4 +1,5 @@
 ## JupyterNoteBook
+Julia+python+Rの各言語の名称から命名されたとのこと。
 + 1.FizzBuzz
   + 仕様
     + 3の時は"Fizz"を出力
